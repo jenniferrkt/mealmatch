@@ -1,0 +1,52 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id           Int       @id @default(autoincrement())
+  email        String    @unique
+  passwordHash String    @map("passwordHash")
+  name         String?
+  createdAt    DateTime  @default(now()) @db.Timestamptz(6)
+  dob          DateTime? @db.Date
+
+  @@map("User")
+}
+
+model Recipe {
+  id          String   @id
+  title       String   @unique
+  description String?
+  image       String?
+  tags        String?
+  calories    Int?
+  protein     Int?
+  carbs       Int?
+  fat         Int?
+  createdAt   DateTime @default(now()) @db.Timestamptz(6)
+  ingredients Json?    @default("[]")
+  steps       Json?    @default("[]")
+
+  @@map("Recipe")
+}
+
+enum BudgetLevel {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum DietType {
+  NONE
+  VEGAN
+  VEGETARIAN
+  KETO
+  PALEO
+  PESCATARIAN
+}

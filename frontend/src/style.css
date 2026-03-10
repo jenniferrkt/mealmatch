@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-baby-powder, #f8f7f2);
+  color: var(--color-text-primary, #aaafad);
+}
+
+.surface {
+  background: var(--color-baby-powder-2, #f7f9f1);
+}
+
+.recipe-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 10px 25px -20px rgba(15, 23, 42, 0.8);
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px -20px rgba(15, 23, 42, 0.35);
+}
+
+.recipe-card__image {
+  transition: transform 0.4s ease;
+}
+
+.recipe-card:hover .recipe-card__image {
+  transform: scale(1.05);
+}
+
+.favorite-btn {
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.favorite-btn:active {
+  transform: scale(0.96);
+}
+
+.favorite-btn--active {
+  animation: fav-bounce 0.35s ease;
+}
+
+@keyframes fav-bounce {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  animation: shimmer 1.4s infinite;
+  transform: translateX(-100%);
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+/* App theme tokens (Tailwind v4 @theme) */
+@theme {
+  --color-baby-powder: #F8F7F2;   /* warm page background */
+  --color-baby-powder-2: #F7F9F1; /* neutral inner blocks */
+  --color-text-primary: #AAAFAD;  /* main text */
+  --color-text-secondary: #737978;/* secondary text */
+  --color-accent: #D78152;        /* persian orange */
+  --color-accent-soft: #9EB789;   /* olivine */
+}
+
+/* Global base */
+:root { color-scheme: light; }
+body {
+  background: var(--color-baby-powder);
+  color: var(--color-text-primary);
+}
+
+/* Optional helpers for surfaces */
+.surface {
+  background: var(--color-baby-powder-2);
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* no background here – it will come from App.vue */
+body {
+  background: transparent;
+}

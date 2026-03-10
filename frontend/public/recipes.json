@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "recipeId": "REC001",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "title": "Honey Garlic Chicken",
+    "description": "Sweet & savory, perfect for a quick weeknight dinner.",
+    "nutrition": {
+      "calories": { "value": 450, "unit": "kcal" },
+      "protein": { "value": 30, "unit": "g" },
+      "carbs": { "value": 25, "unit": "g" }
+    },
+    "button": { "text": "View steps", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["chicken", "dinner", "sweet", "savory"]
+  },
+  {
+    "id": 2,
+    "recipeId": "REC002",
+    "image": "https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=800&q=80",
+    "title": "Veggie Stir Fry",
+    "description": "Crunchy vegetables tossed in a light soy-ginger glaze.",
+    "nutrition": {
+      "calories": { "value": 410, "unit": "kcal" },
+      "protein": { "value": 18, "unit": "g" },
+      "carbs": { "value": 48, "unit": "g" }
+    },
+    "button": { "text": "Cook it", "action": "viewRecipeSteps", "icon": "sparkles" },
+    "tags": ["vegetarian", "asian", "quick"]
+  },
+  {
+    "id": 3,
+    "recipeId": "REC003",
+    "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=800&q=80",
+    "title": "Beef Bolognese",
+    "description": "Slow simmered beef ragu with al dente pasta.",
+    "nutrition": {
+      "calories": { "value": 690, "unit": "kcal" },
+      "protein": { "value": 32, "unit": "g" },
+      "carbs": { "value": 72, "unit": "g" }
+    },
+    "button": { "text": "View steps", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["beef", "pasta", "comfort"]
+  },
+  {
+    "id": 4,
+    "recipeId": "REC004",
+    "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=80",
+    "title": "Quinoa Power Salad",
+    "description": "Protein-packed quinoa, roasted veggies, lemon dressing.",
+    "nutrition": {
+      "calories": { "value": 380, "unit": "kcal" },
+      "protein": { "value": 16, "unit": "g" },
+      "carbs": { "value": 42, "unit": "g" }
+    },
+    "button": { "text": "Assemble", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["healthy", "salad", "gluten-free"]
+  },
+  {
+    "id": 5,
+    "recipeId": "REC005",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "title": "Spicy Tofu Bowl",
+    "description": "Crispy tofu, pickled veggies, chili crunch.",
+    "nutrition": {
+      "calories": { "value": 460, "unit": "kcal" },
+      "protein": { "value": 24, "unit": "g" },
+      "carbs": { "value": 40, "unit": "g" }
+    },
+    "button": { "text": "Start cooking", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["vegan", "spicy", "bowl"]
+  },
+  {
+    "id": 6,
+    "recipeId": "REC006",
+    "image": "https://images.unsplash.com/photo-1447078806655-40579c2520d6?auto=format&fit=crop&w=800&q=80",
+    "title": "Creamy Mushroom Pasta",
+    "description": "Garlic mushrooms in a silky parmesan sauce.",
+    "nutrition": {
+      "calories": { "value": 620, "unit": "kcal" },
+      "protein": { "value": 22, "unit": "g" },
+      "carbs": { "value": 70, "unit": "g" }
+    },
+    "button": { "text": "View steps", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["pasta", "mushroom", "comfort"]
+  },
+  {
+    "id": 7,
+    "recipeId": "REC007",
+    "image": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=800&q=80",
+    "title": "Salmon Teriyaki",
+    "description": "Glazed salmon with sesame greens.",
+    "nutrition": {
+      "calories": { "value": 540, "unit": "kcal" },
+      "protein": { "value": 35, "unit": "g" },
+      "carbs": { "value": 28, "unit": "g" }
+    },
+    "button": { "text": "View steps", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["fish", "asian", "dinner"]
+  },
+  {
+    "id": 8,
+    "recipeId": "REC008",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "title": "Greek Salad",
+    "description": "Crisp cucumbers, tomatoes, feta, oregano vinaigrette.",
+    "nutrition": {
+      "calories": { "value": 310, "unit": "kcal" },
+      "protein": { "value": 12, "unit": "g" },
+      "carbs": { "value": 24, "unit": "g" }
+    },
+    "button": { "text": "Assemble", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["salad", "vegetarian", "refreshing"]
+  },
+  {
+    "id": 9,
+    "recipeId": "REC009",
+    "image": "https://images.unsplash.com/photo-1608039829574-887caaf6f6d9?auto=format&fit=crop&w=800&q=80",
+    "title": "Chicken Fajitas",
+    "description": "Sizzling peppers, marinated chicken, warm tortillas.",
+    "nutrition": {
+      "calories": { "value": 560, "unit": "kcal" },
+      "protein": { "value": 34, "unit": "g" },
+      "carbs": { "value": 58, "unit": "g" }
+    },
+    "button": { "text": "View steps", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["chicken", "mexican"]
+  },
+  {
+    "id": 10,
+    "recipeId": "REC010",
+    "image": "https://images.unsplash.com/photo-1612874472174-19ce7f024d06?auto=format&fit=crop&w=800&q=80",
+    "title": "Lentil Coconut Curry",
+    "description": "Creamy coconut curry with spiced lentils.",
+    "nutrition": {
+      "calories": { "value": 520, "unit": "kcal" },
+      "protein": { "value": 24, "unit": "g" },
+      "carbs": { "value": 56, "unit": "g" }
+    },
+    "button": { "text": "Simmer", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["vegan", "curry", "spicy"]
+  },
+  {
+    "id": 11,
+    "recipeId": "REC011",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "title": "Shrimp Fried Rice",
+    "description": "Garlic shrimp tossed with fluffy fried rice.",
+    "nutrition": {
+      "calories": { "value": 630, "unit": "kcal" },
+      "protein": { "value": 32, "unit": "g" },
+      "carbs": { "value": 66, "unit": "g" }
+    },
+    "button": { "text": "View steps", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["seafood", "asian", "rice"]
+  },
+  {
+    "id": 12,
+    "recipeId": "REC012",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "title": "Avocado Toast",
+    "description": "Whole-grain toast with smashed avocado & pickled onions.",
+    "nutrition": {
+      "calories": { "value": 320, "unit": "kcal" },
+      "protein": { "value": 10, "unit": "g" },
+      "carbs": { "value": 36, "unit": "g" }
+    },
+    "button": { "text": "Assemble", "action": "viewRecipeSteps", "icon": "plus" },
+    "tags": ["breakfast", "vegetarian"]
+  }
+]
